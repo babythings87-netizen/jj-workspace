@@ -14,7 +14,7 @@ const { chromium } = require('playwright');
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(400);
   await page.screenshot({ path: png, fullPage: true });
-  if (pdf) await page.pdf({ path: pdf, format: 'Letter', printBackground: true });
+  if (pdf) await page.pdf({ path: pdf, preferCSSPageSize: true, printBackground: true });
   await browser.close();
   console.log('rendered', png);
 })();
