@@ -1,11 +1,24 @@
 # Etsy 開店步驟（兒童店）
 
 **預計**：2026-12-08～12-10 開店，一次做完約 1 小時
-**第一個商品**：Claude 先做好「上架包」，開店時直接照著貼
+**第一個商品**：用 [上架包/01-紅包](上架包/01-紅包)，開店時照著貼
 **卡住就截圖傳給 Claude**，看畫面告訴你下一步
 
+## 先確認：你的 Etsy 帳號有沒有開過店（2026-12-03 J.J.：應該有帳號）
+- 登入 Etsy，看畫面上方或大頭貼選單
+  - 有「Shop Manager」：開過店 → 截圖給 Claude，再決定沿用那家店還是另開帳號
+  - 只有「Sell on Etsy」：沒開過 → 直接用這個帳號開兒童店
+- Etsy 一個帳號只能開一家店；之後美業店要用另一個 email 開新帳號
+
+## 用原本的帳號：開店前先改這三個（約 3 分鐘）
+這是你平常買東西的帳號，開店後店面會連到你的個人頁
+1. 公開名字：Account settings → Edit public profile → Your Name → 改成暱稱或刪掉
+   - Etsy 規定這裡不能填店名，暱稱可以
+2. 大頭貼：是你的臉就換掉（之後換成店的 logo）
+3. 收藏清單：點上方的愛心 → Settings → 改成 Private（不公開）
+
 ## 開店前放在手邊
-- 新的 Gmail：只給這家店用（之後美業店要再開一個新的）
+- 你的 Etsy 帳號（沒開過店的那個）
 - 證件：駕照或護照
   - Etsy 會請你拍證件＋自拍，只用來驗證身分，不會公開
 - 手機：收驗證碼、拍照
@@ -14,23 +27,17 @@
 - SSN：個人賣家報稅用
 - 信用卡：付開店費、上架費
 - 不要開 VPN（驗證容易失敗）
-- Claude 傳給你的「第一個商品上架包」
+- 上架包：照片、下載檔、上架文字
 
 ## 步驟
-1. 用電腦打開 etsy.com/sell → Get started → 用新的 Gmail 註冊
+1. 用電腦登入 Etsy → 打開 etsy.com/sell → Get started
 2. Shop preferences（店的設定）
    - Shop language：**English**（選了之後自己不能改，要找客服，一定要選英文）
    - Shop country：United States
    - Shop currency：USD
 3. Name your shop：輸入選好的店名
    - 被用走了就換備選
-4. Stock your shop（第一個商品）：照上架包的順序貼
-   - 照片：照編號順序上傳
-   - Title、Description、Tags：直接複製貼上
-   - About this listing：照上架包寫的選
-   - Type 選 Digital（數位商品）→ 上傳 PDF
-   - Price：照上架包
-   - 有問到 AI：照實選「有使用」（Etsy 允許，只是要標示）
+4. Stock your shop（第一個商品）：照[上架文字](上架包/01-紅包/上架文字.md)的順序貼
 5. How you'll get paid（收款）
    - 選個人（Individual／Sole proprietor）
    - 填姓名、生日、SSN、地址、銀行帳戶
@@ -43,9 +50,7 @@
 9. 按 Open your shop
 
 ## 開好之後（約 5 分鐘）
-- 公開名字：Account settings → Edit public profile → Your Name
-  - 改成暱稱或刪掉
-  - Etsy 規定這裡不能填店名，暱稱可以
+- 打開自己的店面，確認看不到真名和你的照片
 - 把店的網址傳給 Claude
 - 之後 Claude 會傳這些給你貼上（可以分幾次，總共約 10 分鐘）：
   - 大頭貼和店的橫幅
@@ -60,8 +65,11 @@
 - 之後開美業店：用另一個 email 開新帳號；Etsy 規定兩家店都要列在各自的個人頁
 
 ## 來源（2026-12-03 查證）
+- 用原本的帳號開店：https://help.etsy.com/hc/articles/115015672808
+- 一個帳號一家店、第二家店要新 email：https://help.etsy.com/hc/en-us/articles/360017604474
+- 收藏清單設成不公開：https://help.etsy.com/hc/articles/115015439627
+- 帳號隱私設定：https://help.etsy.com/hc/en-us/articles/115015567427-How-to-Update-Your-Account-Privacy-Settings
 - 身分驗證（Persona，證件＋自拍）：https://help.etsy.com/hc/articles/22504854625815
 - 開店費金額會變動：https://valueaddedresource.net/etsy-variable-shop-setup-fee 、https://help.erank.com/blog/understanding-etsys-new-15-setup-fee/
 - 店的語言要找客服才能改：https://help.etsy.com/hc/articles/360002035587
 - 公開名字可以用暱稱、不能用店名：https://help.etsy.com/hc/en-us/articles/360000337387-How-Your-Username-Shop-Name-and-Full-Name-Represent-You
-- 開第二家店：https://help.etsy.com/hc/en-us/articles/360017604474
